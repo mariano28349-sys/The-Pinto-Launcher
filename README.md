@@ -1,76 +1,89 @@
-<p align="center">
-  <img src="assets/banner.png" alt="The Pinto Launcher - Minecraft-inspired landscape banner" width="100%">
-</p><h1 align="center">THE PINTO LAUNCHER</h1><p align="center">
-  <strong>Your Minecraft experience, your way.</strong>
-  <br>
-  Official download repository for The Pinto Launcher.
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android-4CAF50?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Project-The%20Pinto%20Launcher-6AA84F?style=for-the-badge" alt="The Pinto Launcher">
-</p>---
+<div align="center">
 
-🌿 About
+<img src="assets/banner.png" alt="The Pinto Launcher banner" width="100%">
 
-Welcome to the official The Pinto Launcher download repository!
+# The Pinto Launcher
 
-The Pinto Launcher is an Android launcher project focused on providing a dedicated place for its releases and downloadable APK files.
+**A custom Android launcher for a Minecraft experience on mobile.**
 
-This repository is intended to keep official downloads, release information, and update history organized in one place.
+[Downloads](https://github.com/mariano28349-sys/The-Pinto-Launcher/releases) · [Discord Community](https://discord.gg/SKBdxkwvrj)
 
-📥 Downloads
+</div>
 
-All published versions and downloadable files can be found in the GitHub Releases section.
+---
 
-<p align="center">
-  <a href="../../releases">
-    <img src="https://img.shields.io/badge/VIEW-ALL%20RELEASES-4CAF50?style=for-the-badge" alt="View all releases">
-  </a>
-</p>Before downloading:
+## About
 
-- Check the release information.
-- Read the notes for the version you want.
-- Download files only from the official repository.
+The Pinto Launcher is an Android launcher project focused on bringing Minecraft-related game management and customization features together in one mobile interface.
 
-🧱 Features and project information
+This repository is the project's **download hub**. Check the Releases page for published builds and their accompanying notes.
 
-This repository serves as the official distribution hub for The Pinto Launcher.
+## Features
 
-Additional project information and feature documentation can be added here as they become available.
+- **Home screen** — access the launcher's main sections from one interface.
+- **Installations** — browse Minecraft game versions and manage installations.
+- **Mods and resources** — explore downloadable content through supported platforms.
+- **Modrinth and CurseForge** — choose a content platform when browsing resources.
+- **Shaders** — browse shader packs from the launcher.
+- **In-game touch HUD** — a customizable on-screen control layout is shown in the project screenshots.
 
-📸 Screenshots
+> Features and availability may vary between builds. Check each release's notes for details.
 
-Screenshots of The Pinto Launcher interface will be showcased here.
+## Screenshots
 
-<!-- Add official screenshots below when available. -->📋 Release history
+### Home
 
-For detailed version information, changes, and available downloads, visit the "Releases" (../../releases) page.
+<img src="assets/home.jpg" alt="The Pinto Launcher home screen" width="100%">
 
-⚠️ Important information
+### Game versions and installations
 
-- Only use downloads published through the official repository.
-- Check release notes before installing an update.
-- Compatibility and installation requirements may vary between releases.
+<img src="assets/game-versions.jpg" alt="Minecraft game versions in the installations section" width="100%">
 
-👨‍💻 Credits
+### Resource browser
 
-The Pinto Launcher
+<img src="assets/resources.jpg" alt="Resource browser with Modrinth and CurseForge options" width="100%">
 
-Project creator and maintainer: "@mariano28349-sys" (https://github.com/mariano28349-sys)
+### Shader browser
 
-All project-specific credits and third-party acknowledgements should be included with the corresponding release or documentation.
+<img src="assets/shaders.jpg" alt="Shader browser" width="100%">
 
-📄 License and permissions
+### In-game touch HUD
 
-No license has been specified in this repository yet.
+<img src="assets/in-game-hud.jpg" alt="Minecraft gameplay with The Pinto Launcher touch HUD" width="100%">
 
-Unless a license is added, do not assume that the project's files may be redistributed, modified, or reused without permission from their respective copyright holders.
+## Downloads
 
-🔗 Official repository
+**Get published builds from the GitHub Releases page:**
 
-<p align="center">
-  <a href="https://github.com/mariano28349-sys/The-Pinto-Launcher">
-    THE PINTO LAUNCHER — GITHUB
-  </a>
-</p><p align="center">
-  <sub>Made for Minecraft players. Built with dedication.</sub>
-</p>
+[**Open The Pinto Launcher Releases**](https://github.com/mariano28349-sys/The-Pinto-Launcher/releases)
+
+If no release is listed yet, a public APK build has not been published here. Always read the release notes before installing a build.
+
+## Community and support
+
+Join the Discord community for project news, discussions, and support:
+
+[**Join the The Pinto Launcher Discord server**](https://discord.gg/SKBdxkwvrj)
+
+If you encounter a problem, include the launcher version and a clear description of what happened when asking for help.
+
+## Important notice
+
+The Pinto Launcher is an **unofficial, community-made project**. It is not an official Minecraft product and is not affiliated with, endorsed by, or associated with Mojang Studios or Microsoft.
+
+Minecraft is a trademark of Microsoft Corporation. Any third-party platforms, mods, resource packs, and shader packs remain the property of their respective creators.
+
+## Credits
+
+Created and maintained by **mariano28349-sys**.
+
+Thanks to the creators and maintainers of the projects and platforms that make the Minecraft community possible.
+
+---
+
+<div align="center">
+
+**THE PINTO LAUNCHER**  
+*Made for the Minecraft community.*
+
+</div>
